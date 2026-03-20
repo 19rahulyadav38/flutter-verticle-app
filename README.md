@@ -16,7 +16,7 @@ Follow these steps to run the project locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository_url>
+   git clone git@github.com:19rahulyadav38/flutter-verticle-app.git
    cd micro_drama
    ```
 
